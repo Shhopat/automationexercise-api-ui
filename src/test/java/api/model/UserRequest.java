@@ -35,7 +35,7 @@ public class UserRequest {
     @Builder.Default
     private String address2 = "Apt 101";
     @Builder.Default
-    private String country = "USA";
+    private String country = "United States";
     @Builder.Default
     private String zipcode = "00000";
     @Builder.Default
